@@ -1,0 +1,22 @@
+{% extends 'blog/base.html' %}
+{% block title %}Buscar Post{% endblock %}
+{% block content %}
+<h2>Buscar Post por Título</h2>
+<form method="get">
+    {{ form.as_p }}
+    <button type="submit">Buscar</button>
+</form>
+
+{% if termino %}
+    <h3>Resultados para "{{ termino }}":</h3>
+    {% if resultados %}
+        <ul>
+        {% for post in resultados %}
+            <li>{{ post.titulo }} - Autor: {{ post.autor.nombre }} - Categoría: {{ post.categoria.nombre }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No se encontraron posts.</p>
+    {% endif %}
+{% endif %}
+{% endblock %}
