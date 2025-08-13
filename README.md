@@ -1,18 +1,16 @@
-# TuPrimeraPaginaApellido - Proyecto Blog Django
 
-## Instalación y ejecución
 
-1. Clonar el repositorio  
-2. Crear un entorno virtual y activar  
-3. Instalar Django:  
+
+
+
    ```
    pip install django
    ```  
-4. Ejecutar migraciones:  
+ 
    ```
    python manage.py migrate
    ```  
-5. Ejecutar servidor:  
+  
    ```
    python manage.py runserver
    ```
